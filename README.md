@@ -1,5 +1,16 @@
 # Ethernet Menu Bar
 
+[View project on my website →](https://jacoballen.ca/en/projects/ethernet-menu-bar/)
+
+<a href="https://jacoballen.ca/en/projects/ethernet-menu-bar/"><img src="https://jacoballen.ca/assets/projects/ethernet-menu-bar/settings-live.jpg" alt="Ethernet Menu Bar settings window" width="900"></a>
+
+<details>
+<summary>More screenshots</summary>
+
+<a href="https://jacoballen.ca/en/projects/ethernet-menu-bar/"><img src="https://jacoballen.ca/assets/projects/ethernet-menu-bar/menu-open.png" alt="Ethernet Menu Bar showing Ethernet status and network throughput" width="900"></a>
+
+</details>
+
 Une petite application macOS native qui affiche l’état de la connexion Ethernet dans la barre des menus.
 
 L’icône apparaît lorsqu’un câble Ethernet est connecté et disparaît complètement lorsque le lien est coupé. La vitesse affichée (`1G`, `2.5G`, etc.) est la vitesse négociée entre le Mac, l’adaptateur et le routeur — ce n’est pas le débit Internet instantané.
